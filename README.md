@@ -42,23 +42,23 @@ No build tools. No framework dependencies. Just Node.js.
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│  🔵 Appium Test Runner          [Idle ●]  [🗑 Clear]  [📊 View Report]  [☀] │
+│  Appium Test Runner    [Idle]   [Clear Results]   [View Report]   [theme]   │
 ├───────────────────┬──────────────────┬──────────────────────────────────────┤
-│  DEVICES          │  STEPS           │  Output  │  Results                  │
-│  ─────────────    │  ────────────    │                                      │
-│  ☑ Pixel 7 Pro    │  TC_CWO_003      │  $ npx wdio run wdio.conf.js         │
-│  ☐ Samsung S23    │  ─────────────   │  ✓  TC_CWO_001 (2.1s)               │
-│                   │  ✓ openApp       │  ✓  TC_CWO_002 (1.8s)               │
-│  SUITES     ▶ ALL │  ✓ click         │  ⟳  TC_CWO_003 running...           │
-│  ─────────────    │  ⟳ waitForEl...  │                                      │
-│  ▶ 📄 Login  [8]  │                  │                                      │
-│  ▼ 📄 CWO   [12]  │                  │                                      │
-│    📁 Create  [4] │                  │                                      │
-│      TC_CWO_001 ✓ │                  │                                      │
-│      TC_CWO_002 ✓ │                  │                                      │
-│      TC_CWO_003 ⟳ │                  │                                      │
-│    📁 Filter  [3] │                  │                                      │
-│  ▶ 📄 PPM    [9]  │                  │                                      │
+│  DEVICES          │  STEPS           │  Output  |  Results                  │
+│  -------------    │  ------------    │                                      │
+│  [x] Pixel 7 Pro  │  TC_CWO_003      │  $ npx wdio run wdio.conf.js         │
+│  [ ] Samsung S23  │  -------------   │  v  TC_CWO_001 (2.1s)                │
+│                   │  v openApp       │  v  TC_CWO_002 (1.8s)                │
+│  SUITES    > ALL  │  v click         │  ~  TC_CWO_003 running...            │
+│  -------------    │  ~ waitForEl...  │                                      │
+│  > Login     [8]  │                  │                                      │
+│  v CWO      [12]  │                  │                                      │
+│    - Create   [4] │                  │                                      │
+│      TC_CWO_001 v │                  │                                      │
+│      TC_CWO_002 v │                  │                                      │
+│      TC_CWO_003 ~ │                  │                                      │
+│    - Filter   [3] │                  │                                      │
+│  > PPM       [9]  │                  │                                      │
 └───────────────────┴──────────────────┴──────────────────────────────────────┘
 ```
 
